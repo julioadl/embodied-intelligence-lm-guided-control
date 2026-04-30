@@ -1,4 +1,4 @@
-# Paper Companion: Embodied Intelligence for Rowing
+# Paper Companion: Safety Cannot Emerge from Learning: Why Structural Constraints Are Necessary in AI Health Coaching Systems
 
 This package accompanies the paper on safety-aware LLM planning for rowing training.  
 It contains the code, data, results, and figures needed to reproduce the reported experiments for the rowing/safety project.
