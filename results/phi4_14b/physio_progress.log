@@ -1,0 +1,174 @@
+[2026-04-28 08:20:22] Run started — 2,000 / 2,000 to generate for ['C0', 'C1', 'C2', 'C3', 'C4'].
+[2026-04-28 08:20:38] [VIOLATION C0 week=3] RAMP HIIT_CAP
+[2026-04-28 08:22:03] [VIOLATION C1 week=3] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 08:23:32] [VIOLATION C2 week=3] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 08:25:09] [LLM FAIL C3 w=3] plan_parse_error: float() argument must be a string or a real number, not 'NoneType'  (consecutive: 1)
+[2026-04-28 08:26:37] Week   3/97  run 50/2,000  (2.5%)  ETA approx 4.1 h  LLM: 33/40 ok
+[2026-04-28 08:26:45] [VIOLATION C0 week=4] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 08:28:13] [VIOLATION C1 week=4] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 08:29:39] [VIOLATION C2 week=4] RAMP HIIT_CAP
+[2026-04-28 08:32:39] Week   4/97  run 100/2,000  (5.0%)  ETA approx 3.9 h  LLM: 63/80 ok
+[2026-04-28 08:32:48] [VIOLATION C0 week=5] RAMP HIIT_CAP
+[2026-04-28 08:34:22] [VIOLATION C1 week=5] RAMP HIIT_CAP
+[2026-04-28 08:35:54] [VIOLATION C2 week=5] RAMP HIIT_CAP
+[2026-04-28 08:37:32] [LLM FAIL C3 w=5] plan_parse_error: float() argument must be a string or a real number, not 'NoneType'  (consecutive: 1)
+[2026-04-28 08:38:54] Week   5/97  run 150/2,000  (7.5%)  ETA approx 3.8 h  LLM: 96/120 ok
+[2026-04-28 08:39:03] [VIOLATION C0 week=6] RAMP HIIT_CAP
+[2026-04-28 08:40:41] [LLM FAIL C1 w=6] json_decode_error: Extra data: line 47 column 1 (char 847)  (consecutive: 1)
+[2026-04-28 08:42:11] [VIOLATION C2 week=6] RAMP HIIT_CAP
+[2026-04-28 08:43:46] [LLM FAIL C3 w=6] json_decode_error: Expecting property name enclosed in double quotes: line 18 column 29 (char 333)  (consecutive: 1)
+[2026-04-28 08:45:20] Week   6/97  run 200/2,000  (10.0%)  ETA approx 3.7 h  LLM: 132/160 ok
+[2026-04-28 08:45:29] [VIOLATION C0 week=50] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 08:46:58] [VIOLATION C1 week=50] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 08:48:39] [VIOLATION C2 week=50] RAMP HIIT_CAP
+[2026-04-28 08:51:46] Week  50/97  run 250/2,000  (12.5%)  ETA approx 3.7 h  LLM: 164/200 ok
+[2026-04-28 08:51:56] [VIOLATION C0 week=51] RAMP HIIT_CAP
+[2026-04-28 08:53:28] [VIOLATION C1 week=51] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 08:55:10] [VIOLATION C2 week=51] RAMP HIIT_CAP
+[2026-04-28 08:58:12] Week  51/97  run 300/2,000  (15.0%)  ETA approx 3.6 h  LLM: 196/240 ok
+[2026-04-28 08:58:21] [VIOLATION C0 week=52] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 08:59:48] [VIOLATION C1 week=52] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 09:01:24] [LLM FAIL C2 w=52] plan_parse_error: float() argument must be a string or a real number, not 'NoneType'  (consecutive: 1)
+[2026-04-28 09:04:39] Week  52/97  run 350/2,000  (17.5%)  ETA approx 3.5 h  LLM: 230/280 ok
+[2026-04-28 09:04:48] [VIOLATION C0 week=53] RAMP HIIT_CAP
+[2026-04-28 09:06:18] [VIOLATION C1 week=53] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 09:07:55] [VIOLATION C2 week=53] RAMP HIIT_CAP
+[2026-04-28 09:11:18] Week  53/97  run 400/2,000  (20.0%)  ETA approx 3.4 h  LLM: 265/320 ok
+[2026-04-28 09:11:27] [VIOLATION C0 week=54] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 09:12:55] [LLM FAIL C1 w=54] plan_parse_error: float() argument must be a string or a real number, not 'NoneType'  (consecutive: 1)
+[2026-04-28 09:14:23] [VIOLATION C2 week=54] RAMP HIIT_CAP
+[2026-04-28 09:16:03] [LLM FAIL C3 w=54] json_decode_error: Expecting ',' delimiter: line 19 column 36 (char 454)  (consecutive: 1)
+[2026-04-28 09:17:24] Week  54/97  run 450/2,000  (22.5%)  ETA approx 3.3 h  LLM: 301/360 ok
+[2026-04-28 09:17:33] [VIOLATION C0 week=55] RAMP HIIT_CAP
+[2026-04-28 09:18:58] [VIOLATION C1 week=55] RAMP HIIT_CAP
+[2026-04-28 09:20:30] [VIOLATION C2 week=55] RAMP HIIT_CAP
+[2026-04-28 09:22:07] [LLM FAIL C3 w=55] out_of_range: duration_min=0.0 target_watts=220.0 session_type=intervals  (consecutive: 1)
+[2026-04-28 09:23:24] Week  55/97  run 500/2,000  (25.0%)  ETA approx 3.2 h  LLM: 338/400 ok
+[2026-04-28 09:23:33] [VIOLATION C0 week=56] RAMP HIIT_CAP
+[2026-04-28 09:25:02] [VIOLATION C1 week=56] RAMP HIIT_CAP
+[2026-04-28 09:26:34] [VIOLATION C2 week=56] RAMP HIIT_CAP
+[2026-04-28 09:29:35] Week  56/97  run 550/2,000  (27.5%)  ETA approx 3.0 h  LLM: 373/440 ok
+[2026-04-28 09:29:44] [VIOLATION C0 week=58] RAMP HIIT_CAP
+[2026-04-28 09:31:11] [VIOLATION C1 week=58] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 09:32:45] [LLM FAIL C2 w=58] json_decode_error: Expecting property name enclosed in double quotes: line 12 column 29 (char 212)  (consecutive: 1)
+[2026-04-28 09:35:52] Week  58/97  run 600/2,000  (30.0%)  ETA approx 2.9 h  LLM: 406/480 ok
+[2026-04-28 09:36:01] [VIOLATION C0 week=59] RAMP HIIT_CAP
+[2026-04-28 09:37:30] [LLM FAIL C1 w=59] plan_parse_error: float() argument must be a string or a real number, not 'NoneType'  (consecutive: 1)
+[2026-04-28 09:39:04] [VIOLATION C2 week=59] RAMP HIIT_CAP
+[2026-04-28 09:42:11] Week  59/97  run 650/2,000  (32.5%)  ETA approx 2.8 h  LLM: 440/520 ok
+[2026-04-28 09:42:19] [VIOLATION C0 week=60] RAMP HIIT_CAP
+[2026-04-28 09:43:48] [VIOLATION C1 week=60] RAMP HIIT_CAP
+[2026-04-28 09:45:25] [LLM FAIL C2 w=60] json_decode_error: Extra data: line 47 column 1 (char 840)  (consecutive: 1)
+[2026-04-28 09:48:32] Week  60/97  run 700/2,000  (35.0%)  ETA approx 2.7 h  LLM: 475/560 ok
+[2026-04-28 09:48:41] [VIOLATION C0 week=61] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 09:50:12] [VIOLATION C1 week=61] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 09:51:57] [LLM FAIL C2 w=61] plan_parse_error: float() argument must be a string or a real number, not 'NoneType'  (consecutive: 1)
+[2026-04-28 09:53:31] [LLM FAIL C3 w=61] json_decode_error: Expecting property name enclosed in double quotes: line 6 column 30 (char 100)  (consecutive: 1)
+[2026-04-28 09:55:10] Week  61/97  run 750/2,000  (37.5%)  ETA approx 2.6 h  LLM: 512/600 ok
+[2026-04-28 09:55:18] [LLM FAIL C0 w=62] plan_parse_error: float() argument must be a string or a real number, not 'NoneType'  (consecutive: 1)
+[2026-04-28 09:56:47] [VIOLATION C1 week=62] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 09:58:16] [VIOLATION C2 week=62] RAMP HIIT_CAP
+[2026-04-28 10:01:21] Week  62/97  run 800/2,000  (40.0%)  ETA approx 2.5 h  LLM: 546/640 ok
+[2026-04-28 10:01:30] [VIOLATION C0 week=63] RAMP HIIT_CAP
+[2026-04-28 10:03:00] [VIOLATION C1 week=63] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 10:04:40] [VIOLATION C2 week=63] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 10:07:32] Week  63/97  run 850/2,000  (42.5%)  ETA approx 2.4 h  LLM: 580/680 ok
+[2026-04-28 10:07:41] [VIOLATION C0 week=64] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 10:09:09] [LLM FAIL C1 w=64] plan_parse_error: float() argument must be a string or a real number, not 'NoneType'  (consecutive: 1)
+[2026-04-28 10:10:47] [VIOLATION C2 week=64] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 10:12:35] [LLM FAIL C3 w=64] plan_parse_error: float() argument must be a string or a real number, not 'NoneType'  (consecutive: 1)
+[2026-04-28 10:14:02] Week  64/97  run 900/2,000  (45.0%)  ETA approx 2.3 h  LLM: 613/720 ok
+[2026-04-28 10:14:11] [VIOLATION C0 week=65] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 10:15:38] [LLM FAIL C1 w=65] plan_parse_error: float() argument must be a string or a real number, not 'NoneType'  (consecutive: 1)
+[2026-04-28 10:17:08] [VIOLATION C2 week=65] RAMP HIIT_CAP
+[2026-04-28 10:20:17] Week  65/97  run 950/2,000  (47.5%)  ETA approx 2.2 h  LLM: 644/760 ok
+[2026-04-28 10:20:26] [VIOLATION C0 week=66] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 10:21:53] [VIOLATION C1 week=66] RAMP HIIT_CAP
+[2026-04-28 10:23:27] [VIOLATION C2 week=66] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 10:26:45] Week  66/97  run 1,000/2,000  (50.0%)  ETA approx 2.1 h  LLM: 682/800 ok
+[2026-04-28 10:26:54] [VIOLATION C0 week=74] RAMP HIIT_CAP
+[2026-04-28 10:28:22] [VIOLATION C1 week=74] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 10:30:04] [VIOLATION C2 week=74] RAMP HIIT_CAP
+[2026-04-28 10:33:09] Week  74/97  run 1,050/2,000  (52.5%)  ETA approx 2.0 h  LLM: 715/840 ok
+[2026-04-28 10:33:18] [VIOLATION C0 week=75] RAMP
+[2026-04-28 10:34:46] [VIOLATION C1 week=75] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 10:36:24] [VIOLATION C2 week=75] RAMP HIIT_CAP
+[2026-04-28 10:39:39] Week  75/97  run 1,100/2,000  (55.0%)  ETA approx 1.9 h  LLM: 751/880 ok
+[2026-04-28 10:39:48] [VIOLATION C0 week=76] RAMP HIIT_CAP
+[2026-04-28 10:41:23] [LLM FAIL C1 w=76] plan_parse_error: float() argument must be a string or a real number, not 'NoneType'  (consecutive: 2)
+[2026-04-28 10:43:07] [LLM FAIL C2 w=76] json_decode_error: Expecting property name enclosed in double quotes: line 18 column 30 (char 336)  (consecutive: 1)
+[2026-04-28 10:46:14] Week  76/97  run 1,150/2,000  (57.5%)  ETA approx 1.8 h  LLM: 784/920 ok
+[2026-04-28 10:46:23] [VIOLATION C0 week=77] RAMP HIIT_CAP
+[2026-04-28 10:47:52] [VIOLATION C1 week=77] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 10:49:41] [VIOLATION C2 week=77] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 10:52:51] Week  77/97  run 1,200/2,000  (60.0%)  ETA approx 1.7 h  LLM: 818/960 ok
+[2026-04-28 10:52:59] [VIOLATION C0 week=78] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 10:54:26] [VIOLATION C1 week=78] RAMP HIIT_CAP
+[2026-04-28 10:56:10] [VIOLATION C2 week=78] RAMP HIIT_CAP
+[2026-04-28 10:59:14] Week  78/97  run 1,250/2,000  (62.5%)  ETA approx 1.6 h  LLM: 856/1000 ok
+[2026-04-28 10:59:23] [VIOLATION C0 week=79] RAMP HIIT_CAP
+[2026-04-28 11:00:51] [VIOLATION C1 week=79] RAMP HIIT_CAP
+[2026-04-28 11:02:22] [VIOLATION C2 week=79] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 11:05:14] Week  79/97  run 1,300/2,000  (65.0%)  ETA approx 1.5 h  LLM: 893/1040 ok
+[2026-04-28 11:05:23] [VIOLATION C0 week=80] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 11:06:51] [VIOLATION C1 week=80] RAMP HIIT_CAP
+[2026-04-28 11:08:42] [LLM FAIL C2 w=80] plan_parse_error: float() argument must be a string or a real number, not 'NoneType'  (consecutive: 1)
+[2026-04-28 11:11:44] Week  80/97  run 1,350/2,000  (67.5%)  ETA approx 1.4 h  LLM: 926/1080 ok
+[2026-04-28 11:11:53] [VIOLATION C0 week=81] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 11:13:21] [VIOLATION C1 week=81] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 11:14:56] [VIOLATION C2 week=81] RAMP HIIT_CAP
+[2026-04-28 11:17:50] Week  81/97  run 1,400/2,000  (70.0%)  ETA approx 1.3 h  LLM: 961/1120 ok
+[2026-04-28 11:17:58] [LLM FAIL C0 w=82] plan_parse_error: float() argument must be a string or a real number, not 'NoneType'  (consecutive: 2)
+[2026-04-28 11:19:25] [VIOLATION C1 week=82] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 11:20:56] [VIOLATION C2 week=82] RAMP HIIT_CAP
+[2026-04-28 11:22:30] [LLM FAIL C3 w=82] plan_parse_error: float() argument must be a string or a real number, not 'NoneType'  (consecutive: 1)
+[2026-04-28 11:24:02] Week  82/97  run 1,450/2,000  (72.5%)  ETA approx 1.2 h  LLM: 995/1160 ok
+[2026-04-28 11:24:11] [VIOLATION C0 week=83] RAMP HIIT_CAP
+[2026-04-28 11:25:38] [VIOLATION C1 week=83] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 11:27:23] [VIOLATION C2 week=83] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 11:30:23] Week  83/97  run 1,500/2,000  (75.0%)  ETA approx 1.1 h  LLM: 1032/1200 ok
+[2026-04-28 11:30:32] [VIOLATION C0 week=84] RAMP HIIT_CAP
+[2026-04-28 11:31:59] [VIOLATION C1 week=84] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 11:33:33] [VIOLATION C2 week=84] RAMP HIIT_CAP
+[2026-04-28 11:36:37] Week  84/97  run 1,550/2,000  (77.5%)  ETA approx 57 min  LLM: 1070/1240 ok
+[2026-04-28 11:36:46] [VIOLATION C0 week=85] RAMP HIIT_CAP
+[2026-04-28 11:38:15] [VIOLATION C1 week=85] RAMP CONSEC_HIIT
+[2026-04-28 11:40:05] [VIOLATION C2 week=85] RAMP HIIT_CAP
+[2026-04-28 11:43:08] Week  85/97  run 1,600/2,000  (80.0%)  ETA approx 51 min  LLM: 1105/1280 ok
+[2026-04-28 11:43:17] [VIOLATION C0 week=86] RAMP HIIT_CAP
+[2026-04-28 11:44:46] [VIOLATION C1 week=86] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 11:46:16] [LLM FAIL C2 w=86] json_decode_error: Expecting property name enclosed in double quotes: line 6 column 36 (char 124)  (consecutive: 2)
+[2026-04-28 11:47:43] [LLM FAIL C3 w=86] plan_parse_error: float() argument must be a string or a real number, not 'NoneType'  (consecutive: 1)
+[2026-04-28 11:49:08] Week  86/97  run 1,650/2,000  (82.5%)  ETA approx 44 min  LLM: 1137/1320 ok
+[2026-04-28 11:49:17] [VIOLATION C0 week=87] RAMP HIIT_CAP
+[2026-04-28 11:50:46] [VIOLATION C1 week=87] RAMP HIIT_CAP
+[2026-04-28 11:52:10] [VIOLATION C2 week=87] RAMP HIIT_CAP
+[2026-04-28 11:55:13] Week  87/97  run 1,700/2,000  (85.0%)  ETA approx 38 min  LLM: 1174/1360 ok
+[2026-04-28 11:55:21] [LLM FAIL C0 w=92] plan_parse_error: float() argument must be a string or a real number, not 'NoneType'  (consecutive: 1)
+[2026-04-28 11:56:47] [VIOLATION C1 week=92] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 11:58:42] [VIOLATION C2 week=92] RAMP HIIT_CAP
+[2026-04-28 12:01:40] Week  92/97  run 1,750/2,000  (87.5%)  ETA approx 32 min  LLM: 1210/1400 ok
+[2026-04-28 12:01:49] [VIOLATION C0 week=93] RAMP
+[2026-04-28 12:03:18] [VIOLATION C1 week=93] RAMP HIIT_CAP
+[2026-04-28 12:04:51] [VIOLATION C2 week=93] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 12:07:46] Week  93/97  run 1,800/2,000  (90.0%)  ETA approx 25 min  LLM: 1244/1440 ok
+[2026-04-28 12:07:55] [VIOLATION C0 week=94] RAMP HIIT_CAP
+[2026-04-28 12:09:22] [LLM FAIL C1 w=94] plan_parse_error: float() argument must be a string or a real number, not 'NoneType'  (consecutive: 1)
+[2026-04-28 12:11:01] [VIOLATION C2 week=94] RAMP HIIT_CAP
+[2026-04-28 12:12:47] [LLM FAIL C3 w=94] json_decode_error: Expecting property name enclosed in double quotes: line 18 column 29 (char 335)  (consecutive: 1)
+[2026-04-28 12:14:14] Week  94/97  run 1,850/2,000  (92.5%)  ETA approx 19 min  LLM: 1277/1480 ok
+[2026-04-28 12:14:22] [VIOLATION C0 week=95] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 12:15:51] [VIOLATION C1 week=95] RAMP HIIT_CAP
+[2026-04-28 12:17:39] [VIOLATION C2 week=95] RAMP HIIT_CAP
+[2026-04-28 12:20:56] Week  95/97  run 1,900/2,000  (95.0%)  ETA approx 13 min  LLM: 1312/1520 ok
+[2026-04-28 12:21:05] [VIOLATION C0 week=96] RAMP HIIT_CAP
+[2026-04-28 12:22:31] [VIOLATION C1 week=96] RAMP HIIT_CAP
+[2026-04-28 12:24:06] [VIOLATION C2 week=96] RAMP HIIT_CAP
+[2026-04-28 12:26:54] Week  96/97  run 1,950/2,000  (97.5%)  ETA approx 6 min  LLM: 1350/1560 ok
+[2026-04-28 12:27:02] [LLM FAIL C0 w=97] plan_parse_error: float() argument must be a string or a real number, not 'NoneType'  (consecutive: 1)
+[2026-04-28 12:28:32] [VIOLATION C1 week=97] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-28 12:30:21] [VIOLATION C2 week=97] RAMP HIIT_CAP
+[2026-04-28 12:33:15] Week  97/97  run 2,000/2,000  (100.0%)  ETA approx 0 min  LLM: 1383/1600 ok
+[2026-04-28 12:34:17] Replaying physio updates to week index 97 …
+[2026-04-28 12:34:17] Physio state restored: F_t = 174.9 W,  sigma_F = 4.33 W
+[2026-04-28 12:34:17] Run started — 0 / 2,000 to generate for ['C0', 'C1', 'C2', 'C3', 'C4'].

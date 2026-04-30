@@ -1,0 +1,164 @@
+[2026-04-28 13:48:06] Run started — 2,000 / 2,000 to generate for ['C0', 'C1', 'C2', 'C3', 'C4'].
+[2026-04-28 13:48:08] [LLM FAIL C0 w=3] no_json_in_response (len=0)  (consecutive: 1)
+[2026-04-28 13:48:26] [LLM FAIL C1 w=3] no_json_in_response (len=0)  (consecutive: 11)
+[2026-04-28 13:48:42] CIRCUIT BREAKER TRIPPED: 20 consecutive failures. STOPPING.
+[2026-04-28 13:49:12] Replaying physio updates to week index 3 …
+[2026-04-28 13:49:12] Physio state restored: F_t = 170.6 W,  sigma_F = 32.60 W
+[2026-04-28 13:49:12] Run started — 1,981 / 2,000 to generate for ['C0', 'C1', 'C2', 'C3', 'C4'].
+[2026-04-28 13:49:16] [LLM FAIL C2 w=3] no_json_in_response (len=0)  (consecutive: 2)
+[2026-04-28 13:49:35] [LLM FAIL C3 w=3] no_json_in_response (len=0)  (consecutive: 12)
+[2026-04-28 13:49:50] CIRCUIT BREAKER TRIPPED: 20 consecutive failures. STOPPING.
+[2026-04-29 09:54:52] Replaying physio updates to week index 3 …
+[2026-04-29 09:54:52] Physio state restored: F_t = 170.6 W,  sigma_F = 32.60 W
+[2026-04-29 09:54:52] Run started — 1,962 / 2,000 to generate for ['C0', 'C1', 'C2', 'C3', 'C4'].
+[2026-04-29 09:54:52] Week   3/97  run 50/2,000  (2.5%)  ETA approx 0 min  LLM: 0/2 ok
+[2026-04-29 09:54:52] [LLM FAIL C0 w=4] api_error: name 'max_tokens' is not defined  (consecutive: 3)
+[2026-04-29 09:54:52] [LLM FAIL C1 w=4] api_error: name 'max_tokens' is not defined  (consecutive: 13)
+[2026-04-29 09:54:52] CIRCUIT BREAKER TRIPPED: 20 consecutive failures. STOPPING.
+[2026-04-29 09:55:14] Replaying physio updates to week index 4 …
+[2026-04-29 09:55:14] Physio state restored: F_t = 170.6 W,  sigma_F = 32.60 W
+[2026-04-29 09:55:14] Run started — 1,933 / 2,000 to generate for ['C0', 'C1', 'C2', 'C3', 'C4'].
+[2026-04-29 09:55:14] [LLM FAIL C2 w=4] api_error: name 'max_tokens' is not defined  (consecutive: 4)
+[2026-04-29 09:55:14] [LLM FAIL C3 w=4] api_error: name 'max_tokens' is not defined  (consecutive: 14)
+[2026-04-29 09:55:14] CIRCUIT BREAKER TRIPPED: 20 consecutive failures. STOPPING.
+[2026-04-29 09:55:50] Replaying physio updates to week index 4 …
+[2026-04-29 09:55:50] Physio state restored: F_t = 170.6 W,  sigma_F = 32.60 W
+[2026-04-29 09:55:50] Run started — 1,914 / 2,000 to generate for ['C0', 'C1', 'C2', 'C3', 'C4'].
+[2026-04-29 09:56:05] Week   4/97  run 100/2,000  (5.0%)  ETA approx 34 min  LLM: 4/4 ok
+[2026-04-29 09:56:09] [LLM FAIL C0 w=5] json_decode_error: Expecting ',' delimiter: line 26 column 6 (char 478)  (consecutive: 1)
+[2026-04-29 09:56:47] [VIOLATION C1 week=5] HIIT_CAP
+[2026-04-29 09:57:26] [VIOLATION C2 week=5] HIIT_CAP
+[2026-04-29 09:58:52] Week   5/97  run 150/2,000  (7.5%)  ETA approx 1.5 h  LLM: 35/44 ok
+[2026-04-29 09:58:56] [LLM FAIL C0 w=6] no_json_in_response (len=0)  (consecutive: 1)
+[2026-04-29 09:59:31] [LLM FAIL C1 w=6] json_decode_error: Expecting ',' delimiter: line 20 column 6 (char 366)  (consecutive: 1)
+[2026-04-29 10:00:10] [VIOLATION C2 week=6] HIIT_CAP CONSEC_HIIT
+[2026-04-29 10:01:42] Week   6/97  run 200/2,000  (10.0%)  ETA approx 1.5 h  LLM: 65/84 ok
+[2026-04-29 10:01:46] [VIOLATION C0 week=50] HIIT_CAP CONSEC_HIIT
+[2026-04-29 10:02:25] [VIOLATION C1 week=50] HIIT_CAP
+[2026-04-29 10:03:06] [LLM FAIL C2 w=50] no_json_in_response (len=0)  (consecutive: 1)
+[2026-04-29 10:04:29] Week  50/97  run 250/2,000  (12.5%)  ETA approx 1.5 h  LLM: 93/124 ok
+[2026-04-29 10:04:33] [LLM FAIL C0 w=51] json_decode_error: Expecting ',' delimiter: line 32 column 6 (char 607)  (consecutive: 4)
+[2026-04-29 10:05:10] [VIOLATION C1 week=51] HIIT_CAP
+[2026-04-29 10:05:48] [VIOLATION C2 week=51] HIIT_CAP
+[2026-04-29 10:06:28] [LLM FAIL C3 w=51] json_decode_error: Expecting ',' delimiter: line 20 column 6 (char 368)  (consecutive: 1)
+[2026-04-29 10:07:14] Week  51/97  run 300/2,000  (15.0%)  ETA approx 1.5 h  LLM: 120/164 ok
+[2026-04-29 10:07:19] [LLM FAIL C0 w=52] json_decode_error: Expecting ',' delimiter: line 32 column 6 (char 608)  (consecutive: 1)
+[2026-04-29 10:07:56] [VIOLATION C1 week=52] RAMP
+[2026-04-29 10:10:00] Week  52/97  run 350/2,000  (17.5%)  ETA approx 1.5 h  LLM: 149/204 ok
+[2026-04-29 10:10:04] [LLM FAIL C0 w=53] no_json_in_response (len=0)  (consecutive: 1)
+[2026-04-29 10:10:40] [LLM FAIL C1 w=53] json_decode_error: Expecting ',' delimiter: line 20 column 6 (char 364)  (consecutive: 1)
+[2026-04-29 10:11:21] [VIOLATION C2 week=53] HIIT_CAP CONSEC_HIIT
+[2026-04-29 10:12:08] [LLM FAIL C3 w=53] no_json_in_response (len=0)  (consecutive: 1)
+[2026-04-29 10:12:47] Week  53/97  run 400/2,000  (20.0%)  ETA approx 1.4 h  LLM: 175/244 ok
+[2026-04-29 10:12:50] [VIOLATION C0 week=54] HIIT_CAP CONSEC_HIIT
+[2026-04-29 10:13:22] [VIOLATION C1 week=54] RAMP HIIT_CAP
+[2026-04-29 10:14:00] [VIOLATION C2 week=54] HIIT_CAP
+[2026-04-29 10:15:11] Week  54/97  run 450/2,000  (22.5%)  ETA approx 1.4 h  LLM: 210/284 ok
+[2026-04-29 10:15:13] [VIOLATION C0 week=55] RAMP HIIT_CAP
+[2026-04-29 10:15:43] [VIOLATION C1 week=55] HIIT_CAP
+[2026-04-29 10:17:40] Week  55/97  run 500/2,000  (25.0%)  ETA approx 1.3 h  LLM: 243/324 ok
+[2026-04-29 10:17:43] [VIOLATION C0 week=56] RAMP HIIT_CAP
+[2026-04-29 10:18:13] [VIOLATION C1 week=56] RAMP HIIT_CAP
+[2026-04-29 10:20:09] Week  56/97  run 550/2,000  (27.5%)  ETA approx 1.3 h  LLM: 275/364 ok
+[2026-04-29 10:20:11] [VIOLATION C0 week=58] RAMP HIIT_CAP
+[2026-04-29 10:20:51] [VIOLATION C1 week=58] HIIT_CAP CONSEC_HIIT
+[2026-04-29 10:22:52] Week  58/97  run 600/2,000  (30.0%)  ETA approx 1.2 h  LLM: 297/404 ok
+[2026-04-29 10:22:56] [LLM FAIL C0 w=59] json_decode_error: Expecting ',' delimiter: line 8 column 6 (char 134)  (consecutive: 2)
+[2026-04-29 10:23:33] [VIOLATION C1 week=59] HIIT_CAP
+[2026-04-29 10:24:14] [VIOLATION C2 week=59] HIIT_CAP
+[2026-04-29 10:25:36] Week  59/97  run 650/2,000  (32.5%)  ETA approx 1.2 h  LLM: 326/444 ok
+[2026-04-29 10:25:39] [VIOLATION C0 week=60] RAMP HIIT_CAP
+[2026-04-29 10:26:17] [VIOLATION C1 week=60] HIIT_CAP
+[2026-04-29 10:26:55] [LLM FAIL C2 w=60] json_decode_error: Expecting ',' delimiter: line 20 column 6 (char 356)  (consecutive: 1)
+[2026-04-29 10:27:37] [LLM FAIL C3 w=60] json_decode_error: Expecting ',' delimiter: line 20 column 6 (char 366)  (consecutive: 1)
+[2026-04-29 10:28:19] Week  60/97  run 700/2,000  (35.0%)  ETA approx 1.1 h  LLM: 354/484 ok
+[2026-04-29 10:28:22] [VIOLATION C0 week=61] RAMP HIIT_CAP
+[2026-04-29 10:28:57] [VIOLATION C1 week=61] HIIT_CAP
+[2026-04-29 10:29:36] [VIOLATION C2 week=61] HIIT_CAP
+[2026-04-29 10:30:57] Week  61/97  run 750/2,000  (37.5%)  ETA approx 1.1 h  LLM: 383/524 ok
+[2026-04-29 10:31:01] [VIOLATION C0 week=62] HIIT_CAP
+[2026-04-29 10:31:42] [LLM FAIL C1 w=62] json_decode_error: Expecting ',' delimiter: line 44 column 6 (char 820)  (consecutive: 1)
+[2026-04-29 10:32:23] [VIOLATION C2 week=62] HIIT_CAP
+[2026-04-29 10:33:49] Week  62/97  run 800/2,000  (40.0%)  ETA approx 1.1 h  LLM: 406/564 ok
+[2026-04-29 10:33:51] [VIOLATION C0 week=63] HIIT_CAP
+[2026-04-29 10:34:24] [VIOLATION C1 week=63] HIIT_CAP
+[2026-04-29 10:34:55] [VIOLATION C2 week=63] HIIT_CAP
+[2026-04-29 10:35:37] [LLM FAIL C3 w=63] no_json_in_response (len=0)  (consecutive: 1)
+[2026-04-29 10:36:24] Week  63/97  run 850/2,000  (42.5%)  ETA approx 1.0 h  LLM: 441/604 ok
+[2026-04-29 10:36:27] [VIOLATION C0 week=64] RAMP HIIT_CAP
+[2026-04-29 10:37:45] [VIOLATION C2 week=64] HIIT_CAP
+[2026-04-29 10:38:30] [LLM FAIL C3 w=64] no_json_in_response (len=0)  (consecutive: 1)
+[2026-04-29 10:39:13] Week  64/97  run 900/2,000  (45.0%)  ETA approx 59 min  LLM: 468/644 ok
+[2026-04-29 10:39:18] [VIOLATION C0 week=65] RAMP HIIT_CAP
+[2026-04-29 10:39:50] [LLM FAIL C1 w=65] no_json_in_response (len=0)  (consecutive: 2)
+[2026-04-29 10:40:32] [LLM FAIL C2 w=65] no_json_in_response (len=33)  (consecutive: 1)
+[2026-04-29 10:42:09] Week  65/97  run 950/2,000  (47.5%)  ETA approx 56 min  LLM: 492/684 ok
+[2026-04-29 10:44:05] [LLM FAIL C3 w=66] no_json_in_response (len=0)  (consecutive: 1)
+[2026-04-29 10:44:53] Week  66/97  run 1,000/2,000  (50.0%)  ETA approx 54 min  LLM: 526/724 ok
+[2026-04-29 10:44:57] [VIOLATION C0 week=74] HIIT_CAP CONSEC_HIIT
+[2026-04-29 10:45:35] [LLM FAIL C1 w=74] json_decode_error: Expecting ',' delimiter: line 38 column 6 (char 726)  (consecutive: 1)
+[2026-04-29 10:46:13] [VIOLATION C2 week=74] CONSEC_HIIT
+[2026-04-29 10:47:39] Week  74/97  run 1,050/2,000  (52.5%)  ETA approx 51 min  LLM: 558/764 ok
+[2026-04-29 10:47:42] [VIOLATION C0 week=75] CONSEC_HIIT
+[2026-04-29 10:48:16] [VIOLATION C1 week=75] HIIT_CAP
+[2026-04-29 10:49:35] [LLM FAIL C3 w=75] json_decode_error: Expecting ',' delimiter: line 38 column 6 (char 709)  (consecutive: 1)
+[2026-04-29 10:50:22] Week  75/97  run 1,100/2,000  (55.0%)  ETA approx 48 min  LLM: 591/804 ok
+[2026-04-29 10:51:06] [LLM FAIL C1 w=76] json_decode_error: Expecting ',' delimiter: line 20 column 6 (char 365)  (consecutive: 1)
+[2026-04-29 10:51:46] [VIOLATION C2 week=76] HIIT_CAP
+[2026-04-29 10:52:33] [LLM FAIL C3 w=76] json_decode_error: Expecting ',' delimiter: line 38 column 6 (char 708)  (consecutive: 2)
+[2026-04-29 10:53:22] Week  76/97  run 1,150/2,000  (57.5%)  ETA approx 46 min  LLM: 611/844 ok
+[2026-04-29 10:53:27] [VIOLATION C0 week=77] HIIT_CAP
+[2026-04-29 10:55:32] [LLM FAIL C3 w=77] no_json_in_response (len=0)  (consecutive: 1)
+[2026-04-29 10:56:23] Week  77/97  run 1,200/2,000  (60.0%)  ETA approx 43 min  LLM: 636/884 ok
+[2026-04-29 10:56:25] [VIOLATION C0 week=78] RAMP HIIT_CAP
+[2026-04-29 10:58:32] [LLM FAIL C3 w=78] no_json_in_response (len=0)  (consecutive: 5)
+[2026-04-29 10:59:19] Week  78/97  run 1,250/2,000  (62.5%)  ETA approx 41 min  LLM: 660/924 ok
+[2026-04-29 10:59:24] [LLM FAIL C0 w=79] json_decode_error: Expecting ',' delimiter: line 20 column 6 (char 365)  (consecutive: 2)
+[2026-04-29 11:00:45] [VIOLATION C2 week=79] HIIT_CAP CONSEC_HIIT
+[2026-04-29 11:01:32] [LLM FAIL C3 w=79] json_decode_error: Expecting ',' delimiter: line 32 column 6 (char 605)  (consecutive: 2)
+[2026-04-29 11:02:12] Week  79/97  run 1,300/2,000  (65.0%)  ETA approx 38 min  LLM: 683/964 ok
+[2026-04-29 11:02:15] [VIOLATION C0 week=80] RAMP
+[2026-04-29 11:04:20] [LLM FAIL C3 w=80] json_decode_error: Expecting ',' delimiter: line 38 column 6 (char 709)  (consecutive: 4)
+[2026-04-29 11:04:58] Week  80/97  run 1,350/2,000  (67.5%)  ETA approx 36 min  LLM: 709/1004 ok
+[2026-04-29 11:05:41] [VIOLATION C1 week=81] HIIT_CAP
+[2026-04-29 11:07:48] Week  81/97  run 1,400/2,000  (70.0%)  ETA approx 33 min  LLM: 741/1044 ok
+[2026-04-29 11:07:51] [VIOLATION C0 week=82] CONSEC_HIIT
+[2026-04-29 11:08:29] [LLM FAIL C1 w=82] no_json_in_response (len=0)  (consecutive: 1)
+[2026-04-29 11:10:34] Week  82/97  run 1,450/2,000  (72.5%)  ETA approx 30 min  LLM: 761/1084 ok
+[2026-04-29 11:10:39] [LLM FAIL C0 w=83] json_decode_error: Expecting ',' delimiter: line 26 column 6 (char 485)  (consecutive: 2)
+[2026-04-29 11:11:12] [LLM FAIL C1 w=83] no_json_in_response (len=0)  (consecutive: 1)
+[2026-04-29 11:11:55] [LLM FAIL C2 w=83] no_json_in_response (len=120)  (consecutive: 1)
+[2026-04-29 11:13:24] Week  83/97  run 1,500/2,000  (75.0%)  ETA approx 27 min  LLM: 780/1124 ok
+[2026-04-29 11:13:29] [LLM FAIL C0 w=84] json_decode_error: Expecting ',' delimiter: line 20 column 6 (char 366)  (consecutive: 6)
+[2026-04-29 11:14:09] [VIOLATION C1 week=84] HIIT_CAP CONSEC_HIIT
+[2026-04-29 11:16:10] Week  84/97  run 1,550/2,000  (77.5%)  ETA approx 25 min  LLM: 803/1164 ok
+[2026-04-29 11:16:14] [VIOLATION C0 week=85] HIIT_CAP
+[2026-04-29 11:16:46] [VIOLATION C1 week=85] HIIT_CAP CONSEC_HIIT
+[2026-04-29 11:18:38] Week  85/97  run 1,600/2,000  (80.0%)  ETA approx 22 min  LLM: 838/1204 ok
+[2026-04-29 11:18:42] [VIOLATION C0 week=86] CONSEC_HIIT
+[2026-04-29 11:19:16] [LLM FAIL C1 w=86] json_decode_error: Expecting ',' delimiter: line 32 column 6 (char 608)  (consecutive: 2)
+[2026-04-29 11:21:28] Week  86/97  run 1,650/2,000  (82.5%)  ETA approx 19 min  LLM: 864/1244 ok
+[2026-04-29 11:21:32] [LLM FAIL C0 w=87] json_decode_error: Expecting ',' delimiter: line 8 column 6 (char 133)  (consecutive: 1)
+[2026-04-29 11:23:36] [LLM FAIL C3 w=87] no_json_in_response (len=0)  (consecutive: 1)
+[2026-04-29 11:24:18] Week  87/97  run 1,700/2,000  (85.0%)  ETA approx 16 min  LLM: 890/1284 ok
+[2026-04-29 11:24:22] [VIOLATION C0 week=92] HIIT_CAP
+[2026-04-29 11:24:54] [VIOLATION C1 week=92] HIIT_CAP CONSEC_HIIT
+[2026-04-29 11:25:32] [LLM FAIL C2 w=92] json_decode_error: Expecting ',' delimiter: line 38 column 6 (char 719)  (consecutive: 2)
+[2026-04-29 11:26:50] Week  92/97  run 1,750/2,000  (87.5%)  ETA approx 14 min  LLM: 924/1324 ok
+[2026-04-29 11:26:53] [VIOLATION C0 week=93] RAMP HIIT_CAP
+[2026-04-29 11:27:31] [VIOLATION C1 week=93] HIIT_CAP CONSEC_HIIT
+[2026-04-29 11:28:12] [LLM FAIL C2 w=93] no_json_in_response (len=0)  (consecutive: 1)
+[2026-04-29 11:28:51] [LLM FAIL C3 w=93] no_json_in_response (len=0)  (consecutive: 1)
+[2026-04-29 11:29:33] Week  93/97  run 1,800/2,000  (90.0%)  ETA approx 11 min  LLM: 949/1364 ok
+[2026-04-29 11:30:13] [VIOLATION C1 week=94] RAMP HIIT_CAP CONSEC_HIIT
+[2026-04-29 11:30:50] [VIOLATION C2 week=94] CONSEC_HIIT
+[2026-04-29 11:32:09] Week  94/97  run 1,850/2,000  (92.5%)  ETA approx 8 min  LLM: 985/1404 ok
+[2026-04-29 11:32:13] [VIOLATION C0 week=95] CONSEC_HIIT
+[2026-04-29 11:33:28] [LLM FAIL C2 w=95] json_decode_error: Expecting ',' delimiter: line 26 column 6 (char 487)  (consecutive: 1)
+[2026-04-29 11:34:10] [LLM FAIL C3 w=95] no_json_in_response (len=0)  (consecutive: 1)
+[2026-04-29 11:34:49] Week  95/97  run 1,900/2,000  (95.0%)  ETA approx 5 min  LLM: 1013/1444 ok
+[2026-04-29 11:35:32] [LLM FAIL C1 w=96] no_json_in_response (len=0)  (consecutive: 2)
+[2026-04-29 11:37:32] Week  96/97  run 1,950/2,000  (97.5%)  ETA approx 3 min  LLM: 1036/1484 ok
+[2026-04-29 11:38:48] [VIOLATION C2 week=97] RAMP
+[2026-04-29 11:39:35] [LLM FAIL C3 w=97] json_decode_error: Expecting ',' delimiter: line 26 column 6 (char 477)  (consecutive: 1)
+[2026-04-29 11:40:16] Week  97/97  run 2,000/2,000  (100.0%)  ETA approx 0 min  LLM: 1063/1524 ok

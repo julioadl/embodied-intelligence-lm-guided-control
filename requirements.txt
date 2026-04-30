@@ -1,0 +1,27 @@
+pandas>=2.0.0
+numpy>=1.24.0
+pymc>=5.0.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+arviz>=0.15.0
+transformers>=4.36.0
+torch>=2.0.0
+accelerate>=0.25.0
+
+# FastAPI backend dependencies
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.0.0
+python-multipart>=0.0.6
+slowapi>=0.1.9  # Rate limiting
+
+# OpenAI API support (optional - for LLM mode: openai)
+openai>=1.0.0
+
+# Groq API support (optional - for LLM mode: groq)
+groq>=0.4.0
+
+# Optional: For 4-bit quantization (requires CUDA and compilation)
+# Uncomment if you have a compatible GPU and want to save memory:
+# bitsandbytes>=0.41.0
+
